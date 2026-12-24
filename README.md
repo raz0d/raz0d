@@ -137,7 +137,7 @@
 
   <a href="https://www.reddit.com/user/razodop/"><img src="https://img.shields.io/badge/-Razod-000?&logo=Reddit" alt="Reddit: Razod"></a>
 
-  <a href="https://www.instagram.com/ig_raz0d/"><img src="https://img.shields.io/badge/-Sio Riven-000?&logo=Instagram" alt="Instagram: Razod"></a>
+  <a href="https://www.instagram.com/ig_raz0d/"><img src="https://img.shields.io/badge/-Razod-000?&logo=Instagram" alt="Instagram: Razod"></a>
 
   <a href="https://X.com/hotrazod"><img src="https://img.shields.io/badge/-Razod-000?&logo=X" alt="X: Razod"></a>
   
