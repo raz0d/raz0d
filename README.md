@@ -230,7 +230,7 @@
   <img src="https://img.shields.io/badge/-Git-000?&logo=Git"><br>
   <img src="https://img.shields.io/badge/-GitHub-000?&logo=GitHub"><br>
   <img src="https://img.shields.io/badge/-VS%20Code-000?&logo=Visual-Studio-Code"><br>
-  <img src="https://img.shields.io/badge/-Android%20Studio-000?&logo=Android-Studio">
+  <!-- <img src="https://img.shields.io/badge/-Android%20Studio-000?&logo=Android-Studio"> -->
 </p>
 
 ### Databases:
