@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/240906093-9be4d344-6782-461a-b5a6-32a07bf7b34e.gif" width="280" alt="Hello">
+  <img src="https://user-images.githubusercontent.com/74038190/240906093-9be4d344-6782-461a-b5a6-32a07bf7b34e.gif" alt="Hello">
 </p>
 
 <p align="center">
@@ -11,9 +11,9 @@
 
 ### About me
 
-In Class 12, I built [an e-commerce system](https://github.com/raz0d/High-School-E-Commerce-Project) with Python and MySQL. Back then, I wanted to get a sale into the database. Now I’m curious about every step between a click and the reply, right down to the packets I can see in Wireshark.
+I’m a student developer at **Galgotias University (2026–2030)**, pursuing a B.Tech in Computer Science Engineering with a specialisation in cybersecurity. I’m curious about how software interacts with the systems it runs on, from the way Linux handles a request to what I can see in a network capture.
 
-At **Galgotias University (2026–2030)**, I’m studying cybersecurity. I also experiment with on-device AI. My favourite test is to put my phone in airplane mode and see if it can still answer questions from my lecture notes.
+Independent projects give me room to explore software development and try out new technologies. Lately, I’ve been experimenting with running language models on a phone to see how much work can stay on the device.
 
 ### Technical arsenal
 
@@ -22,7 +22,7 @@ I use these tools in coursework, personal projects and security labs. Green mark
 <p align="center">
   <picture>
     <source media="(max-width: 1000px)" srcset="assets/arsenal-mobile.svg">
-    <img src="assets/arsenal.svg" width="100%" alt="Languages / C · Python · JavaScript · Bash. Web development / HTML · CSS · React · TypeScript · Node.js · Express. Databases / SQL · MySQL · PostgreSQL. Operating systems / Linux · Kali Linux · Windows. Developer tools / Git · GitHub · VS Code. Network security (learning) / Wireshark · Nmap · Bettercap. Local AI (learning) / Qwen2.5 · GGUF · Local retrieval. Programming (learning) / C++ · Classes · Recursion.">
+    <img src="assets/arsenal.svg" width="100%" alt="Languages / C · C++ · Python · JavaScript · Bash. Web development / HTML · CSS · React · TypeScript · Node.js · Express. Databases / SQL · MySQL · PostgreSQL. Operating systems / Linux · Kali Linux · Windows. Developer tools / Git · GitHub · VS Code. Network security (learning) / Wireshark · Nmap · Bettercap. Local AI (learning) / Qwen2.5 · GGUF · Local retrieval. Programming (learning) / C++.">
   </picture>
 </p>
 
@@ -31,11 +31,11 @@ I use these tools in coursework, personal projects and security labs. Green mark
 <p align="center">
   <picture>
     <source media="(max-width: 1000px)" srcset="assets/exploring-mobile.svg">
-    <img src="assets/exploring.svg" width="100%" alt="I’m learning how to design C++ classes, read network captures, keep an app in sync with its database and trace recursive calls in memory.">
+    <img src="assets/exploring.svg" width="100%" alt="I’m learning C++ by building and testing software and exploring network traffic, data synchronisation and how Linux manages resources.">
   </picture>
 </p>
 
-I keep my [C++ exercises](https://github.com/raz0d/Learning-CPP) and [C notes](https://github.com/raz0d/C-Learning) public. You can see the jump from pointers and functions to classes and access control.
+I keep my [C++ exercises](https://github.com/raz0d/Learning-CPP) and [C notes](https://github.com/raz0d/C-Learning) public.
 
 ### GitHub activity
 
