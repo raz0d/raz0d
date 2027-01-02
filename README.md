@@ -40,7 +40,7 @@ I keep my [C++ exercises](https://github.com/raz0d/Learning-CPP) and [C notes](h
 ### GitHub activity
 
 <p align="center">
-  <a href="./assets/activity.svg?raw=true" title="Open the heatmap to explore daily commit counts"><picture>
+  <a href="https://raw.githubusercontent.com/raz0d/raz0d/refs/heads/heatmap-tooltip-preview/assets/activity.svg" title="Open the heatmap to explore daily commit counts"><picture>
     <source media="(max-width: 1000px)" srcset="assets/activity-mobile.svg">
     <img src="assets/activity.svg" width="100%" alt="Public GitHub activity for raz0d. Repository and star totals, recent commits, longest streak in the displayed period and source languages by file size.">
   </picture></a>
