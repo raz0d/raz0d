@@ -40,13 +40,13 @@ I keep my [C++ exercises](https://github.com/raz0d/Learning-CPP) and [C notes](h
 ### GitHub activity
 
 <p align="center">
-  <a href="https://github.com/raz0d?tab=repositories"><picture>
+  <a href="./assets/activity.svg?raw=true" title="Open the heatmap to explore daily commit counts"><picture>
     <source media="(max-width: 1000px)" srcset="assets/activity-mobile.svg">
     <img src="assets/activity.svg" width="100%" alt="Public GitHub activity for raz0d. Repository and star totals, recent commits, longest streak in the displayed period and source languages by file size.">
   </picture></a>
 </p>
 
-<sub>Public, non-fork repositories. The calendar and streak count my default-branch commits over 13 weeks in UTC. Language share uses source file sizes.</sub>
+<sub><a href="https://github.com/raz0d?tab=repositories">Public, non-fork repositories</a>. The calendar and streak count my default-branch commits over 13 weeks in UTC. Language share uses source file sizes.</sub>
 
 ### Selected projects
 

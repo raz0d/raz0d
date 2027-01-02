@@ -97,13 +97,34 @@ function activity(repos, date, mobile) {
     const cell=mobile?19:22
     const x0=mobile?33:41
     const y0=18
-    counts.forEach((n,i)=>{
-      grid+=rect(x0+Math.floor(i/7)*cell,y0+i%7*18,cell-4,14,colors[n===0?0:n===1?1:n<4?2:n<7?3:4],3)
-    })
+    const entries=[...dates.entries()]
+    const dayLabel=new Intl.DateTimeFormat('en-US',{month:'long',day:'numeric',year:'numeric',timeZone:'UTC'})
+    // GitHub embeds the dashboard as a single image. Direct SVG views can
+    // also expose pointer and keyboard targets without scripts or a server.
+    let overlay=`<style>
+      .day {pointer-events:all;cursor:help;outline:none}
+      .day:hover,.day:focus-visible {stroke:#E6EDF3;stroke-width:1.5}
+      .day:hover + .tip,.day:focus-visible + .tip {visibility:visible}
+    </style>`
+    for(const [i,[iso,n]] of entries.entries()){
+      const x=x0+Math.floor(i/7)*cell, y=y0+i%7*18, width=cell-4
+      const message=n+(n===1?' commit':' commits')+' on '+dayLabel.format(new Date(iso+'T00:00:00Z'))
+      const fill=colors[n===0?0:n===1?1:n<4?2:n<7?3:4]
+      grid+=rect(x,y,width,14,fill,3,'none','aria-hidden="true"')
+        .replace('/>','><title>'+message+'</title></rect>')
+      // Keep the hit area over its exact cell. Paint callouts above all rows.
+      const cx=x+width/2, left=Math.max(-10,Math.min(cx-136,mobile?68:98))
+      overlay+=rect(x,y,width,14,'transparent',3,'none',
+        `class="day" data-date="${iso}" tabindex="0" role="img" aria-label="${message}"`)
+      const box=rect(left,y-42,272,32,s,6,'#596676')
+      const arrow=path(`M${cx-5} ${y-10.5}l5 5 5-5`,'#596676',1,s)
+      overlay+=g('translate(0 0)',box+arrow+label(left+136,y-21,message,15,white,500,false,'middle'),
+        'class="tip" visibility="hidden" pointer-events="none" aria-hidden="true"')
+    }
     for (const [i,day] of [[1,'M'],[3,'W'],[5,'F']]) grid+=label(3,y0+i*18+12,day,14,muted,500,true)
     grid+=label(0,166,'Since '+[...dates.keys()][0],14,soft,400,true)
     colors.forEach((c,i)=>grid+=rect((mobile?195:227)+i*17,155,13,12,c,2))
-    return grid
+    return grid+overlay
   }
   function legend() {
     const raw=Object.entries(languages)
@@ -130,7 +151,7 @@ function activity(repos, date, mobile) {
   a+=mobile?path('M20 353h340',b,1):path('M415 157v166',b,1)
   a+=g(mobile?'translate(25 382)':'translate(447 166)',legend())
   const title=`${date} UTC. ${repos.length} public repositories, ${stars} stars. ${total} commits since ${[...dates.keys()][0]}, best streak ${best} days.`
-  return svg(w,h,title,a)
+  return svg(w,h,title,a).replace('role="img"','role="group"')
 }
 
 const data=await collect()
