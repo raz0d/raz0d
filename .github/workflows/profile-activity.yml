@@ -1,0 +1,32 @@
+name: Refresh profile activity
+on:
+  schedule:
+    - cron: '27 3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.repository == 'raz0d/raz0d'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Render the public activity panels
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/activity.mjs
+      - name: Save changed panels
+        run: |
+          git add -- assets/activity.svg assets/activity-mobile.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh public GitHub activity'
+          git push
